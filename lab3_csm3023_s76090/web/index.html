@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE3023 Lab Dashboard</title>
+    <style>
+        :root {
+            --primary-blue: #004d99;
+            --bg-light: #f4f7f9;
+            --text-dark: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: var(--primary-blue);
+            text-align: center;
+            border-bottom: 3px solid var(--primary-blue);
+            padding-bottom: 10px;
+        }
+        .student-info {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        h2 {
+            border-left: 5px solid var(--primary-blue);
+            padding-left: 10px;
+            margin-top: 30px;
+            font-size: 1.4rem;
+        }
+        .task-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 0;
+            list-style: none;
+        }
+        .task-item {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .task-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: var(--primary-blue);
+        }
+        .task-item a {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: var(--primary-blue);
+            font-weight: bold;
+        }
+        .exercise-box {
+            margin-top: 20px;
+            background: #d1ecf1;
+            border: 2px dashed #0c5460;
+            border-radius: 8px;
+        }
+        .exercise-box a {
+            color: #0c5460;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Web-Based Application Development</h1>
+    
+    <div class="student-info">
+        Course Code: CSE3023 / CSA3023 / CSM3023 [cite: 1]<br>
+        Student: Adam Muqrish Bin Razali [cite: 14]<br>
+        University: Universiti Malaysia Terengganu (UMT) [cite: 715]
+    </div>
+
+    <h2>Lab Module 3 Tasks</h2>
+    <ul class="task-list">
+        <li class="task-item"><a href="memberRegister.jsp">Task 1: Data Passing</a></li>
+        <li class="task-item"><a href="Calculator.jsp">Task 2: Math Operations</a></li>
+        <li class="task-item"><a href="populateArray.jsp">Task 3: Array Data Table</a></li>
+        <li class="task-item"><a href="calculateCarLoan.html">Task 4: Car Loan Logic</a></li>
+        <li class="task-item"><a href="ArrayList.jsp">Task 5: Java API & Directives</a></li>
+        <li class="task-item"><a href="mainPage.jsp">Task 6: Include Directives</a></li>
+    </ul>
+
+    <h2>Final Assessment</h2>
+    <div class="task-item exercise-box">
+        <a href="registerClub.jsp">🚀 Student Club Registration System (Exercise)</a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Lab Submission | Prepared by Syaffiq [cite: 120]
+    </div>
+</div>
+
+</body>
+</html>
